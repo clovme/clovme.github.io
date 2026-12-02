@@ -314,7 +314,7 @@ section[id]{scroll-margin-top:80px}
 <section class="hero">
   <div class="wrap hero-grid">
     <div class="hero-copy">
-      <div class="badge"><span class="pip"></span><span>v0.1.0 · 2026-12-01 更新 · Windows x64</span></div>
+      <div class="badge"><span class="pip"></span><span>v0.1.0 · 2026-12-02 更新 · Windows x64</span></div>
       <h1>把整座笔记库，<br>放回<em>自己的硬盘</em>。</h1>
       <p class="hero-sub">文档笔记是一个本地优先的 Markdown 工作台。你选一个文件夹当库，笔记、附件、索引都长在里面；想加密就整库加密，想备份就推一份快照——没有任何一步需要经过别人的服务器。</p>
       <div class="hero-actions">
@@ -328,7 +328,7 @@ section[id]{scroll-margin-top:80px}
         </a>
       </div>
       <div class="hero-meta">
-        <span>35.4 MB</span><span>Windows 10 / 11</span><span>安装即用，不需要 Node 或 Python</span>
+        <span>33.9 MB</span><span>Windows 10 / 11</span><span>安装即用，不需要 Node 或 Python</span>
       </div>
     </div>
     <div class="pic">
@@ -389,6 +389,21 @@ section[id]{scroll-margin-top:80px}
         <div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="7" cy="5.5" r="2.2"/><circle cx="7" cy="18.5" r="2.2"/><circle cx="17.5" cy="9" r="2.2"/><path d="M7 7.7v8.6"/><path d="M15.3 9h-3.1a3 3 0 0 0-3 3v3"/></svg></div>
         <h3>备份是快照，不是历史</h3>
         <p>一次备份生成一个 <code>snap-</code> 标签，每份都完整独立。没有逐行 diff，仓库不会越滚越大；多台机器同时写也不会打架。</p>
+      </article>
+      <article class="card rv">
+        <div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 5.5 6.9 9H4v6h2.9L11 18.5z"/><path d="M14.8 9.2a3.6 3.6 0 0 1 0 5.6"/><path d="M17.4 6.6a7.2 7.2 0 0 1 0 10.8"/></svg></div>
+        <h3>长文可以听</h3>
+        <p>按段落边合成边播：读到哪段，高亮就跟到哪段；默认提前预取后 3 段，不卡壳。朗读时点任意一段，就从那里接着读下去。</p>
+      </article>
+      <article class="card rv">
+        <div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4.5" width="16" height="15" rx="2"/><path d="M4 9.5h16"/><path d="M9 9.5v10"/><path d="M12.5 13h4"/><path d="M12.5 16.5h4"/></svg></div>
+        <h3>目录树顺手，拖着就换位置</h3>
+        <p>文件夹优先、笔记跟在后面；右键「移动到…」或直接拖动换层级，排序号自动重算，不会因为改个名字就乱了顺序。</p>
+      </article>
+      <article class="card rv">
+        <div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 18 8 6l4.5 12"/><path d="M5.3 14h5.4"/><path d="M17.5 18v-6.3a2.6 2.6 0 0 1 5.2 0V18"/><path d="M17.5 15h5.2"/></svg></div>
+        <h3>排版按眼睛来</h3>
+        <p>字号、行距、段距、正文宽度都能调；字体随包发，不联网下载，断网也不掉字。</p>
       </article>
     </div>
   </div>
@@ -482,8 +497,8 @@ section[id]{scroll-margin-top:80px}
           </a>
         </div>
       </div>
-      <div class="dl-meta"><span>NSIS 安装包 · 35.4 MB</span><span>Windows 10 / 11 x64</span><span>Tauri 2 · Rust · Vue 3</span></div>
-      <p class="dl-note">2026-12-01 重新构建：修复引导阶段生成空备份的问题，安装包已替换为最新 v0.1.0。</p>
+      <div class="dl-meta"><span>NSIS 安装包 · 33.9 MB</span><span>Windows 10 / 11 x64</span><span>Tauri 2 · Rust · Vue 3</span></div>
+      <p class="dl-note">2026-12-02 重新构建：新增「按段朗读」——边播边预取、逐段高亮跟随、朗读中点段跳读；导航树排序重写。安装包已替换为最新 v0.1.0。</p>
       <p class="dl-note">安装包还没有做代码签名，Windows 可能提示「未知发布者」：点「更多信息 → 仍要运行」即可。介意的话，可以自己拉源码编译。</p>
     </div>
   </div>
