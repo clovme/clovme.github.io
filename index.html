@@ -388,7 +388,7 @@ section[id]{scroll-margin-top:80px}
       <article class="card rv">
         <div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="7" cy="5.5" r="2.2"/><circle cx="7" cy="18.5" r="2.2"/><circle cx="17.5" cy="9" r="2.2"/><path d="M7 7.7v8.6"/><path d="M15.3 9h-3.1a3 3 0 0 0-3 3v3"/></svg></div>
         <h3>备份是快照，不是历史</h3>
-        <p>一次备份生成一个 <code>snap-</code> 标签，每份都完整独立。没有逐行 diff，仓库不会越滚越大；多台机器同时写也不会打架。</p>
+        <p>一次备份生成一个 <code>snap-</code> 标签，每份都完整独立。没有逐行 diff，仓库不会越滚越大；外观、朗读、目录顺序这些设置也跟库一起走，克隆回来不用重配。</p>
       </article>
       <article class="card rv">
         <div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 5.5 6.9 9H4v6h2.9L11 18.5z"/><path d="M14.8 9.2a3.6 3.6 0 0 1 0 5.6"/><path d="M17.4 6.6a7.2 7.2 0 0 1 0 10.8"/></svg></div>
@@ -498,7 +498,7 @@ section[id]{scroll-margin-top:80px}
         </div>
       </div>
       <div class="dl-meta"><span>NSIS 安装包 · 33.9 MB</span><span>Windows 10 / 11 x64</span><span>Tauri 2 · Rust · Vue 3</span></div>
-      <p class="dl-note">2026-12-02 重新构建：新增「按段朗读」——边播边预取、逐段高亮跟随、朗读中点段跳读；导航树排序重写。安装包已替换为最新 v0.1.0。</p>
+      <p class="dl-note">2026-12-02 重新构建：新增「按段朗读」——边播边预取、逐段高亮跟随、朗读中点段跳读；目录顺序与外观、朗读等设置改为随库保存，换电脑克隆回来不用重配；库内使用说明同步更新。</p>
       <p class="dl-note">安装包还没有做代码签名，Windows 可能提示「未知发布者」：点「更多信息 → 仍要运行」即可。介意的话，可以自己拉源码编译。</p>
     </div>
   </div>
