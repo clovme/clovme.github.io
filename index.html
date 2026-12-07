@@ -314,7 +314,7 @@ section[id]{scroll-margin-top:80px}
 <section class="hero">
   <div class="wrap hero-grid">
     <div class="hero-copy">
-      <div class="badge"><span class="pip"></span><span>v0.1.0 · 2026-12-02 更新 · Windows x64</span></div>
+      <div class="badge"><span class="pip"></span><span>v0.1.0 · 2026-12-07 更新 · Windows x64</span></div>
       <h1>把整座笔记库，<br>放回<em>自己的硬盘</em>。</h1>
       <p class="hero-sub">文档笔记是一个本地优先的 Markdown 工作台。你选一个文件夹当库，笔记、附件、索引都长在里面；想加密就整库加密，想备份就推一份快照——没有任何一步需要经过别人的服务器。</p>
       <div class="hero-actions">
@@ -328,7 +328,7 @@ section[id]{scroll-margin-top:80px}
         </a>
       </div>
       <div class="hero-meta">
-        <span>33.9 MB</span><span>Windows 10 / 11</span><span>安装即用，不需要 Node 或 Python</span>
+        <span>35.7 MB</span><span>Windows 10 / 11</span><span>安装即用，不需要 Node 或 Python</span>
       </div>
     </div>
     <div class="pic">
@@ -405,6 +405,21 @@ section[id]{scroll-margin-top:80px}
         <h3>排版按眼睛来</h3>
         <p>字号、行距、段距、正文宽度都能调；字体随包发，不联网下载，断网也不掉字。</p>
       </article>
+      <article class="card rv">
+        <div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="12" r="4"/><path d="M12 12h9"/><path d="M17 12v3"/><path d="M20 12v2"/></svg></div>
+        <h3>忘了数据库密码，也能回来</h3>
+        <p>首次设密后可生成一组恢复密钥：随机 160 位，用 AES-GCM 包住库密码，存成本地二进制文件。忘记密码时用它重置，旧密钥随即作废；不想要也可以随时关掉。</p>
+      </article>
+      <article class="card rv">
+        <div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17"/><path d="M12 3.5c2.4 2.3 3.6 5.2 3.6 8.5s-1.2 6.2-3.6 8.5c-2.4-2.3-3.6-5.2-3.6-8.5s1.2-6.2 3.6-8.5z"/></svg></div>
+        <h3>把库只读地借给别的工具</h3>
+        <p>本机只读接口：随机端口、Bearer 令牌、按文档分「只读 / 可拷贝 / 可下载」三档放行。自带网页预览，图片、PDF、音视频、文本附件和公式都能直接看。</p>
+      </article>
+      <article class="card rv">
+        <div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8V5.5A1.5 1.5 0 0 1 5.5 4H8"/><path d="M16 4h2.5A1.5 1.5 0 0 1 20 5.5V8"/><path d="M20 16v2.5a1.5 1.5 0 0 1-1.5 1.5H16"/><path d="M8 20H5.5A1.5 1.5 0 0 1 4 18.5V16"/><path d="M9 9l6 6"/><path d="M15 9l-6 6"/></svg></div>
+        <h3>截图进来就能用</h3>
+        <p>区域截取后直接标注：八个控制点调大小，画笔粗细与颜色、箭头、矩形、马赛克、文字都在。复制、保存，或一键插进当前文档。</p>
+      </article>
     </div>
   </div>
 </section>
@@ -419,8 +434,9 @@ section[id]{scroll-margin-top:80px}
       <h2>两个密码，各管一件事</h2>
       <p>很多笔记应用把「锁定界面」和「加密文件」混成一个密码。这里分开：一个守门，一个守柜子。</p>
       <ul class="notes">
-        <li class="note"><span class="tick"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg></span><span class="txt"><b>数据库密码 · 守柜子</b><span>输对它，整个库才解得开；库里所有文件头都是密文，配置文件和备份仓里也翻不出原文。忘了它，只能靠备份重建。</span></span></li>
+        <li class="note"><span class="tick"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg></span><span class="txt"><b>数据库密码 · 守柜子</b><span>输对它，整个库才解得开；库里所有文件头都是密文，配置文件和备份仓里也翻不出原文。忘了它，可以用恢复密钥重置；两者都丢了，才只能靠备份重建。</span></span></li>
         <li class="note"><span class="tick"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg></span><span class="txt"><b>访问密码 · 守门</b><span>启动、自动锁定、从托盘唤醒都要先过它；可随时改、随时清，忘记还能用密保问题换一把。它不碰数据库。</span></span></li>
+        <li class="note"><span class="tick"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg></span><span class="txt"><b>恢复密钥 · 最后的备用钥匙</b><span>首次设密后可生成一组 160 位恢复密钥，它用 AES-GCM 包住库密码，只存成本地二进制文件。重置密码后旧密钥立即失效，也可以随时重新生成或关闭。</span></span></li>
         <li class="note"><span class="tick"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg></span><span class="txt"><b>没设访问密码，就没有锁</b><span>不出现假锁界面，也不做「用数据库密码开后门」。设了才锁，清掉就不锁，行为始终对得上你的设置。</span></span></li>
       </ul>
     </div>
@@ -444,6 +460,7 @@ section[id]{scroll-margin-top:80px}
         <li class="note"><span class="tick"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg></span><span class="txt"><b>每份快照都完整独立</b><span>上一份坏了、推失败了，都不影响这一份；想回到某一天，检出对应标签就行。</span></span></li>
         <li class="note"><span class="tick"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg></span><span class="txt"><b>推送之前先看一眼，不对就不推</b><span>先比较远端已有标签，没有新东西就跳过，既不会推空快照，也不会覆盖别人的提交。</span></span></li>
         <li class="note"><span class="tick"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg></span><span class="txt"><b>清空分两档，不误伤本地</b><span>「清空云端备份」只删远端快照，本地文档一个字不动；「清空全部快照」才连本地一起退回未备份状态，下一次备份成为全新的第一份。</span></span></li>
+        <li class="note"><span class="tick"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg></span><span class="txt"><b>回到某一天，不用覆盖现在的库</b><span>选一个空文件夹恢复旧快照，确认内容无误后再把数据文件夹切过去。正在用的库不会被就地覆盖，恢复本身也不会弄丢现在的东西。</span></span></li>
       </ul>
     </div>
     <div class="pic">
@@ -469,7 +486,7 @@ section[id]{scroll-margin-top:80px}
     </div>
     <div class="steps">
       <div class="step rv"><div class="step-n">01</div><h3>选一个文件夹</h3><p>新建库，或者克隆一个已有的私有仓库。这个文件夹从此就是你的库。</p></div>
-      <div class="step rv"><div class="step-n">02</div><h3>数据库密码</h3><p>正式版必须设：整个库立刻变密文，不能跳过；忘了只能靠备份重建。</p></div>
+      <div class="step rv"><div class="step-n">02</div><h3>数据库密码</h3><p>正式版必须设：整个库立刻变密文，不能跳过。设完顺手生成一组恢复密钥，忘了密码还有退路。</p></div>
       <div class="step rv"><div class="step-n">03</div><h3>访问密码</h3><p>想锁就设一把，不想锁直接跳过——没有密码就不会出现锁界面。</p></div>
       <div class="step rv"><div class="step-n">04</div><h3>挑外观</h3><p>主题、字号、行距、编辑宽度，按眼睛舒服的来，随时可改。</p></div>
     </div>
@@ -497,8 +514,8 @@ section[id]{scroll-margin-top:80px}
           </a>
         </div>
       </div>
-      <div class="dl-meta"><span>NSIS 安装包 · 33.9 MB</span><span>Windows 10 / 11 x64</span><span>Tauri 2 · Rust · Vue 3</span></div>
-      <p class="dl-note">2026-12-02 重新构建：新增「按段朗读」——边播边预取、逐段高亮跟随、朗读中点段跳读；目录顺序与外观、朗读等设置改为随库保存，换电脑克隆回来不用重配；库内使用说明同步更新。</p>
+      <div class="dl-meta"><span>NSIS 安装包 · 35.7 MB</span><span>Windows 10 / 11 x64</span><span>Tauri 2 · Rust · Vue 3</span></div>
+      <p class="dl-note">2026-12-07 重新构建：新增恢复密钥与「从快照恢复」；帮助窗和内置使用文档同步更新；接口预览支持公式与图片 / PDF / 音视频 / 文本附件；截图标注、窗口状态与附件预览缓存的隐私加固一并进来。</p>
       <p class="dl-note">安装包还没有做代码签名，Windows 可能提示「未知发布者」：点「更多信息 → 仍要运行」即可。介意的话，可以自己拉源码编译。</p>
     </div>
   </div>
